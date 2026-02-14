@@ -22,7 +22,7 @@ TARGET_HAS_UDFPS := true
 WITH_GAPPS := true
 
 
-PRODUCT_NAME := infinity_rtwo
+PRODUCT_NAME := MicaOS_rtwo
 PRODUCT_DEVICE := rtwo
 PRODUCT_MANUFACTURER := motorola
 PRODUCT_BRAND := motorola
